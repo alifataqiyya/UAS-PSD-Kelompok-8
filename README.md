@@ -3,7 +3,7 @@
 
 Proyek akhir mata kuliah **Pengolahan Sinyal dan Digital (PSD)** Program Studi Sains Data, Universitas Negeri Surabaya (2026)[cite: 1]. Proyek ini menganalisis pola periodik curah hujan harian di titik acuan Kota Surabaya selama periode 10 tahun (2015–2024) menggunakan metode **Fast Fourier Transform (FFT)**[cite: 2, 11].
 
-## 👥 Tim Penyusun
+## Tim Penyusun
 * **Permata Witjaksana Putri** (23031554089)[cite: 1]
 * **Daanisy Pasha Salsabila** (25031554062)[cite: 1]
 * **Alifa Taqiyya Ramadhani** (25031554116)[cite: 1]
@@ -12,7 +12,7 @@ Proyek akhir mata kuliah **Pengolahan Sinyal dan Digital (PSD)** Program Studi S
 
 ---
 
-## 📌 Latar Belakang & Tujuan
+## Latar Belakang & Tujuan
 Curah hujan harian di Surabaya mengalami fluktuasi yang dinamis dari waktu ke waktu[cite: 2]. Jika diamati selama 10 tahun sekaligus, lonjakan hujan dan hari kering bercampur sehingga menyulitkan pembacaan pola pengulangan secara visual[cite: 2]. Dengan memperlakukan data curah hujan harian sebagai sinyal waktu diskrit ($\Delta t = 1$ hari), FFT digunakan untuk mengubah sinyal ke domain frekuensi dan mengidentifikasi periode dominan[cite: 2].
 
 **Tujuan Proyek:**
@@ -22,7 +22,7 @@ Curah hujan harian di Surabaya mengalami fluktuasi yang dinamis dari waktu ke wa
 
 ---
 
-## 📊 Dataset
+## Dataset
 Data curah hujan harian diunduh dari **NASA POWER Data Access Viewer (DAV)**[cite: 4, 19].
 
 * **Parameter:** `PRECTOTCORR` (estimasi total curah hujan harian dari produk reanalisis MERRA-2, satuan `mm/day`)[cite: 4]
@@ -38,7 +38,7 @@ Data curah hujan harian diunduh dari **NASA POWER Data Access Viewer (DAV)**[cit
 
 ---
 
-## ⚙️ Metodologi & Alur Program
+## Metodologi & Alur Program
 Implementasi dilakukan pada notebook Python (`code fix PSD.ipynb`) menggunakan pustaka `pandas`, `NumPy`, `Matplotlib`, dan `SciPy`.
 
 1. **Pemuatan & Validasi Data:** Memeriksa metadata CSV, membentuk tanggal dari `YEAR` dan `DOY`, serta memastikan tidak ada data hilang atau duplikat[cite: 4, 11].
@@ -49,7 +49,7 @@ Implementasi dilakukan pada notebook Python (`code fix PSD.ipynb`) menggunakan p
 
 ---
 
-## 📈 Ringkasan Hasil Analisis
+## Ringkasan Hasil Analisis
 
 ### 1. Lima Puncak Spektral Teratas (Rentang 30–730 Hari)
 | Peringkat | Periode (Hari) | Keterangan / Interpretasi |
@@ -72,7 +72,7 @@ Implementasi dilakukan pada notebook Python (`code fix PSD.ipynb`) menggunakan p
 
 ---
 
-## 💻 Cuplikan Kode Inti FFT
+## Cuplikan Kode Inti FFT
 ```python
 import numpy as np
 
